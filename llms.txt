@@ -1,0 +1,9 @@
+# /Habib plumbing and electric/
+
+Canonical Origin: https://haseeb-demo.github.io/habib-plumbing-and-electric
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/habib-plumbing-and-electric/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/habib-plumbing-and-electric/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/habib-plumbing-and-electric/robots.txt): Crawler rules and permissions.
